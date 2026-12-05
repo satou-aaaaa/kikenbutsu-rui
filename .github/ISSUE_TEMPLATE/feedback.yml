@@ -28,7 +28,7 @@ body:
     id: good
     attributes:
       label: よかった所
-      placeholder: 例）片麻岩と結晶片岩のちがいがわかった
+      placeholder: 例）「酸化性固体」と「可燃性固体」のちがいがわかった
     validations:
       required: false
   - type: textarea
